@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="WeightTrack.Domain/WeightTrack.Domain.csproj" />
+  <Project Path="WeightTrack.Infrastructure/WeightTrack.Infrastructure.csproj" />
+  <Project Path="WeightTrack/WeightTrack.WPF.csproj" />
+</Solution>
