@@ -13,7 +13,7 @@
         /// <summary>
         /// Définit le nom de l'Aliment
         /// </summary>
-        public string Name { get; set; }
+        public string Nom { get; set; }
 
         /// <summary>
         /// Définit la marque de l'Aliment
