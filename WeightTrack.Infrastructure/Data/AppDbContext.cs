@@ -8,6 +8,7 @@ namespace WeightTrack.Infrastructure.Data
         public DbSet<AlimentEntity> Aliments { get; set; }
         public DbSet<RepasEntity> Repas {  get; set; }
         public DbSet<RepasAlimentEntity> RepasAliments {  get; set; }
+        public DbSet<JournalEntity> Journaux { get; set; }
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
