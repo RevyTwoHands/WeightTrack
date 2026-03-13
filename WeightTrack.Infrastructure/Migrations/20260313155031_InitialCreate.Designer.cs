@@ -11,7 +11,7 @@ using WeightTrack.Infrastructure.Data;
 namespace WeightTrack.Infrastructure.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20260313141056_InitialCreate")]
+    [Migration("20260313155031_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
@@ -92,7 +92,7 @@ namespace WeightTrack.Infrastructure.Migrations
                     b.HasIndex("Date")
                         .IsUnique();
 
-                    b.ToTable("JournalEntity");
+                    b.ToTable("Journaux");
                 });
 
             modelBuilder.Entity("WeightTrack.Domain.Entities.RepasAlimentEntity", b =>

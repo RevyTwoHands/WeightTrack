@@ -89,7 +89,7 @@ namespace WeightTrack.Infrastructure.Migrations
                     b.HasIndex("Date")
                         .IsUnique();
 
-                    b.ToTable("JournalEntity");
+                    b.ToTable("Journaux");
                 });
 
             modelBuilder.Entity("WeightTrack.Domain.Entities.RepasAlimentEntity", b =>

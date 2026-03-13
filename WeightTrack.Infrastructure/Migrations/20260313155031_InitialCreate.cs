@@ -36,7 +36,7 @@ namespace WeightTrack.Infrastructure.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "JournalEntity",
+                name: "Journaux",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "INTEGER", nullable: false)
@@ -45,7 +45,7 @@ namespace WeightTrack.Infrastructure.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_JournalEntity", x => x.Id);
+                    table.PrimaryKey("PK_Journaux", x => x.Id);
                 });
 
             migrationBuilder.CreateTable(
@@ -61,9 +61,9 @@ namespace WeightTrack.Infrastructure.Migrations
                 {
                     table.PrimaryKey("PK_Repas", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_Repas_JournalEntity_JournalId",
+                        name: "FK_Repas_Journaux_JournalId",
                         column: x => x.JournalId,
-                        principalTable: "JournalEntity",
+                        principalTable: "Journaux",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Cascade);
                 });
@@ -118,8 +118,8 @@ namespace WeightTrack.Infrastructure.Migrations
                 filter: "[CodeBarre] IS NULL");
 
             migrationBuilder.CreateIndex(
-                name: "IX_JournalEntity_Date",
-                table: "JournalEntity",
+                name: "IX_Journaux_Date",
+                table: "Journaux",
                 column: "Date",
                 unique: true);
 
@@ -154,7 +154,7 @@ namespace WeightTrack.Infrastructure.Migrations
                 name: "Repas");
 
             migrationBuilder.DropTable(
-                name: "JournalEntity");
+                name: "Journaux");
         }
     }
 }
